@@ -1,0 +1,43 @@
+{
+  "name": "eu-einvoice-cli",
+  "version": "1.0.0",
+  "description": "Fast, deterministic EN 16931 EU E-Invoice validator, parser, generator & German DATEV EXTF exporter CLI for XRechnung 3.0, ZUGFeRD 2.5 (PDF/A-3), Factur-X 1.09 & Peppol BIS 3.0.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://sente.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seanbabalala/eu-einvoice-cli.git"
+  },
+  "keywords": [
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "peppol",
+    "en16931",
+    "e-invoice",
+    "e-rechnung",
+    "datev",
+    "mcp",
+    "typescript"
+  ],
+  "bin": {
+    "eu-einvoice": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "cli": "node dist/cli.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.3",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
