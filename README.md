@@ -1,10 +1,14 @@
-# EU E-Invoice CLI & TypeScript Library (XRechnung 3.0 · ZUGFeRD 2.5 · Factur-X 1.09 · Peppol BIS 3.0)
+# EU E-Invoice CLI & TypeScript Library — by rlab.works
 
-Fast, zero-LLM, 100% deterministic TypeScript CLI and library for European **EN 16931** electronic invoicing — ready for the **January 1, 2027 Germany B2B E-Rechnung**, **France Factur-X 2026–2027**, and **Belgium Peppol** mandates.
+Fast, zero-LLM, 100% deterministic TypeScript CLI and library for European **EN 16931** electronic invoicing (XRechnung 3.0 · ZUGFeRD 2.5 · Factur-X 1.09 · Peppol BIS 3.0), built by **[rlab.works](https://rlab.works)**.
 
 - **Free Hosted Web Workbench (Zero Retention)**: https://sente.in
-- **Hosted REST API & OpenAPI 3.1**: https://sente.in/api-docs · https://sente.in/openapi.json
-- **22 EN 16931 / BR-DE / Peppol Error Fix Guides**: https://sente.in/errors
+- **Direct Remote MCP Server (12 Tools, Streamable HTTP)**: https://mcp.sente.in
+- **ISO 20022 CAMT.053 & SEPA XML**: https://iso.sente.in
+- **DMARC & Domain Monitor**: https://dmarc.sente.in
+- **Regulatory Filing Alerts (SEC / FDA / Federal)**: https://alerts.sente.in
+- **B2B Payment, LLM & EU VAT Calculators**: https://calc.sente.in
+- **Google Sheets · WordPress · Browser Extension · n8n**: https://mcp.sente.in/ecosystems
 
 ---
 
@@ -100,4 +104,4 @@ Connect through the official [Apify MCP Server](https://mcp.apify.com) and enabl
 
 ## License
 
-MIT
+MIT · Built and maintained by [rlab.works](https://rlab.works) (HK SYC LIMITED).
